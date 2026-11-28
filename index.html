@@ -89,6 +89,13 @@ fbq('track', 'PageView');
 src="https://www.facebook.com/tr?id=1713108412669371&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
+<style id="cta-topo-css">
+html{scroll-behavior:smooth}
+.cta-topo{display:inline-block;background:#1fad3c;color:#fff!important;font-family:Poppins,sans-serif;font-size:18px;font-weight:600;line-height:1.1;padding:16px 28px;border-radius:8px;text-decoration:none;text-align:center;animation:ctaPulse 1.6s ease-in-out infinite}
+.cta-topo:hover{background:#18952f}
+@keyframes ctaPulse{0%,100%{box-shadow:0 0 0 0 rgba(31,173,60,.6)}50%{box-shadow:0 0 14px 4px rgba(31,173,60,.6)}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cta-topo{animation:none}}
+</style>
 </head>
 <body class="wp-singular page-template page-template-elementor_canvas page page-id-341 wp-theme-hello-biz ehbiz-default elementor-default elementor-template-canvas elementor-page elementor-page-341">
 			<div data-elementor-type="wp-page" data-elementor-id="341" class="elementor elementor-341" data-elementor-post-type="page">
@@ -127,6 +134,9 @@ src="https://www.facebook.com/tr?id=1713108412669371&ev=PageView&noscript=1"
 									</li>
 						</ul>
 						</div>
+				<div class="cta-topo-wrap" style="width:100%;display:flex;justify-content:center;margin:24px 0 8px">
+					<a class="cta-topo" href="#oferta-final">QUERO COMPRAR AGORA</a>
+				</div>
 				</div>
 					</div>
 				</div>
@@ -708,7 +718,7 @@ então o <font color="#00BF63">Hacker do Concurso</font> é pra você... </h2>		
 					<h2 class="elementor-heading-title elementor-size-default"><b>Eu sei (e você também sabe): </b>a opção 2 é a mais inteligente, e é a que você mais precisa. Então clica no botão abaixo e comece agora o Hacker do Concurso.</h2>				</div>
 					</div>
 				</div>
-		<div class="elementor-element elementor-element-77daa2f e-flex e-con-boxed e-con e-parent" data-id="77daa2f" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;gradient&quot;}">
+		<div id="oferta-final" class="elementor-element elementor-element-77daa2f e-flex e-con-boxed e-con e-parent" data-id="77daa2f" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;gradient&quot;}">
 					<div class="e-con-inner">
 		<div class="elementor-element elementor-element-5b271cd4 e-con-full e-flex e-con e-child" data-id="5b271cd4" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;gradient&quot;}">
 		<div class="elementor-element elementor-element-5e8cdf5d e-con-full e-flex e-con e-child" data-id="5e8cdf5d" data-element_type="container" data-e-type="container">
@@ -805,7 +815,27 @@ var ElementorProFrontendConfig = {"ajaxurl":"https:\/\/darkgoldenrod-pelican-194
 var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const r=JSON.parse(t.text),s=(window._wpemojiSettings=r,"wpEmojiSettingsSupports"),o=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,r){let a;const s=(a="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),o=(s.textBaseline="top",s.font="600 32px Arial",{});return e.forEach(e=>{o[e]=t(s,e,n,r)}),o}function a(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}r.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(s));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(o),u.toString(),c.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{i(n=e.data),a.terminate(),t(n)})}catch(e){}i(n=f(o,u,c,p))}t(n)}).then(e=>{for(const n in e)r.supports[n]=e[n],r.supports.everything=r.supports.everything&&r.supports[n],"flag"!==n&&(r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&r.supports[n]);var t;r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&!r.supports.flag,r.supports.everything||((t=r.source||{}).concatemoji?a(t.concatemoji):t.wpemoji&&t.twemoji&&(a(t.twemoji),a(t.wpemoji)))});
 //# sourceURL=https://darkgoldenrod-pelican-194459.hostingersite.com/wp-includes/js/wp-emoji-loader.min.js
 </script>
-	</body>
+	<script id="cta-topo-js">
+(function(){
+  var b=document.querySelector('.cta-topo');
+  if(!b)return;
+  b.addEventListener('click',function(e){
+    var t=document.getElementById('oferta-final');
+    if(!t)return;
+    e.preventDefault();
+    document.querySelectorAll('img[loading="lazy"]').forEach(function(i){i.loading='eager';});
+    var go=function(smooth){t.scrollIntoView({behavior:smooth?'smooth':'auto',block:'start'});};
+    go(true);
+    var n=0,fix=setInterval(function(){
+      var top=t.getBoundingClientRect().top;
+      if(Math.abs(top)>4&&n>2)go(false);
+      if(++n>8)clearInterval(fix);
+    },400);
+    if(history.replaceState)history.replaceState(null,'','#oferta-final');
+  });
+})();
+</script>
+</body>
 </html>
 
 <!-- This website is like a Rocket, isn't it? Performance optimized by WP Rocket. Learn more: https://wp-rocket.me - Debug: cached@1795812826 -->
