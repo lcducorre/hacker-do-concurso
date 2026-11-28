@@ -1,0 +1,10 @@
+<svg width="480" height="260" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 260">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2a2a"/><stop offset="1" stop-color="#111"/></linearGradient></defs>
+<rect width="480" height="260" rx="16" fill="url(#g)"/>
+<g transform='translate(130,30)'><rect x='0' y='0' width='220' height='200' rx='12' fill='#fff'/>
+<text x='110' y='38' text-anchor='middle' font-family="Poppins, Arial, sans-serif" font-weight='800' font-size='18' fill='#111'>APROVADOS</text>
+<g fill='#d9d9d9'><rect x='24' y='62' width='150' height='10' rx='5'/><rect x='24' y='92' width='130' height='10' rx='5'/><rect x='24' y='152' width='140' height='10' rx='5'/></g>
+<rect x='14' y='112' width='192' height='30' rx='8' fill='#ffe3e3'/><rect x='24' y='122' width='110' height='10' rx='5' fill='#ff3131'/>
+<circle cx='184' cy='127' r='11' fill='#1fad3c'/><path d='M178 127 l4 4 8-8' stroke='#fff' stroke-width='3' fill='none' stroke-linecap='round'/></g>
+<g transform='translate(330,150)'><circle cx='40' cy='40' r='40' fill='#ffc531'/><path d='M40 16 l7 15 16 2 -12 11 3 16 -14-8 -14 8 3-16 -12-11 16-2z' fill='#fff'/></g>
+</svg>
