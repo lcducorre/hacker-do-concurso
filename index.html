@@ -835,6 +835,13 @@ var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof H
   });
 })();
 </script>
+<script id="backredirect">
+(function(){
+  var destino="https://hackerdoconcurso.vercel.app/desconto/";
+  try{history.pushState({br:1},"",location.href);}catch(e){}
+  window.addEventListener("popstate",function(){location.href=destino+(location.search||"");});
+})();
+</script>
 </body>
 </html>
 
