@@ -82,5 +82,12 @@ li:before{content:"✔";position:absolute;left:4px;color:#1fad3c;font-weight:700
 <script>
 (function(){var s=600,e=document.getElementById('t');setInterval(function(){if(s>0)s--;e.textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');},1000);})();
 </script>
+<script id="backredirect">
+(function(){
+  var destino="https://hackerdoconcurso.vercel.app/desconto2/";
+  try{history.pushState({br:1},"",location.href);}catch(e){}
+  window.addEventListener("popstate",function(){location.href=destino+(location.search||"");});
+})();
+</script>
 </body>
 </html>
