@@ -178,5 +178,12 @@ ul.x li:before{content:"✖";color:#d10500}
 <script>
 (function(){var s=900,e=document.getElementById('t');setInterval(function(){if(s>0)s--;e.textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');},1000);})();
 </script>
+<script id="backredirect">
+(function(){
+  var destino="https://hackerdoconcurso.vercel.app/upsell-desconto/";
+  try{history.pushState({br:1},"",location.href);}catch(e){}
+  window.addEventListener("popstate",function(){location.href=destino+(location.search||"");});
+})();
+</script>
 </body>
 </html>
